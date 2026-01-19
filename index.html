@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Search</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #fefefe;
+        }
+
+        .question h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .question ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .question ul li {
+            margin-bottom: 5px;
+        }
+
+        .correct {
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Quiz Search O'zbek tili test 3 kurs</h1>
+        <input type="text" id="search" placeholder="Search for a question..." oninput="filterQuestions()">
+        <div id="questions">
+            <div class="question">
+                <h2>1. So'z birikmasida grammatik bog'lanish qanday amalga oshadi?</h2>
+                <ul>
+                <li>A) Qo'shimchalar va ko'makchi so'zlar orqali;</li>
+                <li>B) Faqat ma'no orqali;</li>
+                <li>V) Tinish belgilari orqali;</li>
+                <li>G) Intonatsiya orqali;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Qo'shimchalar va ko'makchi so'zlar orqali;</p>
+            </div>
+
+            <div class="question">
+                <h2>2. Erkin va turkum so'z birikmalari bir-biridan nimasi bilan farqlanadi?</h2>
+                <ul>
+                <li>A) Komponentlarining mustaqilligi darajasi bilan;</li>
+                <li>B) Uzunligi bilan;</li>
+                <li>V) Rangi bilan;</li>
+                <li>G) Shakli bilan;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Komponentlarining mustaqilligi darajasi bilan;</p>
+            </div>
+
+            <div class="question">
+                <h2>3. So'z birikmalarini o'rgatishda qaysi metod samarali?</h2>
+                <ul>
+                <li>A) Taqqoslash va tahlil metodi;</li>
+                <li>B) aqliy hujum;</li>
+                <li>V) tinglash va so'zlashuv;</li>
+                <li>G) savol-javob metodi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Taqqoslash va tahlil metodi;</p>
+            </div>
+
+            <div class="question">
+                <h2>4. Murakkab so'z birikmalari nechta so'zdan tashkil topadi?</h2>
+                <ul>
+                <li>A) Uch va undan ortiq so'zdan;</li>
+                <li>B) ikki so'zdan;</li>
+                <li>V) Faqat to'rt so'zdan;</li>
+                <li>G) Faqat besh so'zdan;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Uch va undan ortiq so'zdan;</p>
+            </div>
+
+            <div class="question">
+                <h2>5. So'z birikmalari zanjiriga misol keltiring</h2>
+                <ul>
+                <li>A) Katta oq uy;</li>
+                <li>B) Kitob o'qish;</li>
+                <li>V) Yaxshi bola;</li>
+                <li>G) Yangi darslik;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Katta oq uy;</p>
+            </div>
+
+            <div class="question">
+                <h2>6. Gapning bosh bo'laklari qaysilar?</h2>
+                <ul>
+                <li>A) Ega va kesim;</li>
+                <li>B) To'ldiruvchi va hol;</li>
+                <li>V) Aniqlovchi va to'ldiruvchi;</li>
+                <li>G) Hol va ega;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Ega va kesim;</p>
+            </div>
+
+            <div class="question">
+                <h2>7. Kesimning necha turi mavjud?</h2>
+                <ul>
+                <li>A) Oddiy va murakkab kesim;</li>
+                <li>B) Faqat oddiy kesim;</li>
+                <li>V) Faqat murakkab kesim;</li>
+                <li>G) Uch turi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Oddiy va murakkab kesim;</p>
+            </div>
+
+            <div class="question">
+                <h2>8. Eganing asosiy vazifasi nima?</h2>
+                <ul>
+                <li>A) Gapda ish-harakat egasini bildirish;</li>
+                <li>B) gapni tugallash;</li>
+                <li>V) gapda sifatni bildirish;</li>
+                <li>G) gapda ma'no yuklash;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Gapda ish-harakat egasini bildirish;</p>
+            </div>
+
+            <div class="question">
+                <h2>9. To'ldiruvchi gapning qaysi savollariga javob beradi?</h2>
+                <ul>
+                <li>A) kimni nimani, kimga, nimaga, kimdan, nimadan, kimda, nimada;</li>
+                <li>B) qayerda, nimaga, kimdan, nimadan, kimda, nimada;</li>
+                <li>V) kim, nima, nimani, kimga;</li>
+                <li>G) qachon, qanday, qanaqa;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) kimni nimani, kimga, nimaga, kimdan, nimadan, kimda, nimada;</p>
+            </div>
+
+            <div class="question">
+                <h2>10. Kesimning necha turi mavjud?</h2>
+                <ul>
+                <li>A) ikkita turi;</li>
+                <li>B) to'rtta turi;</li>
+                <li>V) bitta turi;</li>
+                <li>G) Uch turi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) ikkita turi;</p>
+            </div>  
+              <div class="question">
+                <h2>11. To'ldiruvchi gapning qaysi savollariga javob beradi?</h2>
+                <ul>
+                <li>A) Kimni? nimani? kimga? nimaga? kimdan? va hokazo;</li>
+                <li>B) qanday qanaqa;</li>
+                <li>V) qayer kim nima;</li>
+                <li>G) qayerda qancha, qanchadan;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Kimni? nimani? kimga? nimaga? kimdan? va hokazo;</p>
+            </div>
+
+            <div class="question">
+                <h2>12. Aniqlovchi gapda nimani bildiradi?</h2>
+                <ul>
+                <li>A) Predmetning belgisini;</li>
+                <li>B) harakatni belgisini;</li>
+                <li>V) belgini belgisini;</li>
+                <li>G) holatni belgisini;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Predmetning belgisini;</p>
+            </div>
+
+            <div class="question">
+                <h2>13. Hol gapning qaysi bo'lagi hisoblanadi?</h2>
+                <ul>
+                <li>A) Ikkinchi darajali bo'lak;</li>
+                <li>B) Bosh bo'lak;</li>
+                <li>V) Mustaqil bo'lak;</li>
+                <li>G) Kirish so'z;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Ikkinchi darajali bo'lak;</p>
+            </div>
+
+            <div class="question">
+                <h2>14. Holning asosiy turlari qaysilar?</h2>
+                <ul>
+                <li>A) Maqsad, sabab, o'rin-payt, daraja hollari;</li>
+                <li>B) taqlid maqsad holi;</li>
+                <li>V) payt, daraja holi;</li>
+                <li>G) Faqat sabab holi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Maqsad, sabab, o'rin-payt, daraja hollari;</p>
+            </div>
+
+            <div class="question">
+                <h2>15. Gapning uyushiq bo'laklari qanday ajratiladi?</h2>
+                <ul>
+                <li>A) Vergul bilan;</li>
+                <li>B) Nuqta bilan;</li>
+                <li>V) Ikki nuqta bilan;</li>
+                <li>G) Tire bilan;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Vergul bilan;</p>
+            </div>
+
+            <div class="question">
+                <h2>16. Gap bo'lagi sanalmaydigan birliklar qaysilar?</h2>
+                <ul>
+                <li>A) Undalma, kirish so'z, kirish birikma va gaplar;</li>
+                <li>B) ega va kesim;</li>
+                <li>V) yuklama, bog'lovchi;</li>
+                <li>G) yuklama bog'lovchi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Undalma, kirish so'z, kirish birikma va gaplar;</p>
+            </div>
+
+            <div class="question">
+                <h2>17. Orfoepiya bo'limida nima o'rganiladi?</h2>
+                <ul>
+                <li>A) to'g'ri talaffuz qilish qoidalari;</li>
+                <li>B) to'g'ri yozish qoidalari;</li>
+                <li>V) tinish belgilari;</li>
+                <li>G) tovush va harflar;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) to'g'ri talaffuz qilish qoidalari;</p>
+            </div>
+
+            <div class="question">
+                <h2>18. Gap ifoda maqsadiga ko'ra necha turga bo'linadi?</h2>
+                <ul>
+                <li>A) Darak, so'roq, buyruq, istak gaplari;</li>
+                <li>B) darak gap, so'roq, undov gap;</li>
+                <li>V) darak va so'roq gap;</li>
+                <li>G) undov, so'roq, istak, buyruq gap;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Darak, so'roq, buyruq, istak gaplari;</p>
+            </div>
+
+            <div class="question">
+                <h2>19. Bir bosh bo'lakli gaplar qanday gaplar?</h2>
+                <ul>
+                <li>A) Faqat egali yoki faqat kesimli gaplar;</li>
+                <li>B) Ikki egali gaplar;</li>
+                <li>V) Ikki kesimli gaplar;</li>
+                <li>G) Bo'laksiz gaplar;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Faqat egali yoki faqat kesimli gaplar;</p>
+            </div>
+
+            <div class="question">
+                <h2>20. Qo'shma gap nima?</h2>
+                <ul>
+                <li>A) Ikki yoki undan ortiq sodda gaplardan tashkil topgan gap;</li>
+                <li>B) ikkita egadan iborat bo'lgan gap;</li>
+                <li>V) kirish so'z va undalmali gap;</li>
+                <li>G) Faqat kesimdan iborat gap;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Ikki yoki undan ortiq sodda gaplardan tashkil topgan gap;</p>
+            </div>
+
+            <div class="question">
+                <h2>21. Ko'chirma gapli qo'shma gapda nimalar mavjud?</h2>
+                <ul>
+                <li>A) Ko'chirma gap va muallif gapi;</li>
+                <li>B) Faqat ko'chirma gap;</li>
+                <li>V) kirish so'z;</li>
+                <li>G) o'zlashtirma gap va ko'chirma gap;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Ko'chirma gap va muallif gapi;</p>
+            </div>
+
+            <div class="question">
+                <h2>22. Boshlang'ich sinflarda sintaksis o'qitishning maqsadi nima?</h2>
+                <ul>
+                <li>A) O'quvchilarda to'g'ri gap tuzish ko'nikmalarini shakllantirish;</li>
+                <li>B) Faqat grammatikani o'rgatish;</li>
+                <li>V) yozuv va tahlil qilishni o'rgatish;</li>
+                <li>G) Faqat o'qishni o'rgatish;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) O'quvchilarda to'g'ri gap tuzish ko'nikmalarini shakllantirish;</p>
+            </div>
+
+            <div class="question">
+                <h2>23. Tinish belgilari nima uchun ishlatiladi?</h2>
+                <ul>
+                <li>A) Gap mazmunini aniqroq ifodalash uchun;</li>
+                <li>B) nutqni bezash uchun;</li>
+                <li>V) Fikrni aniqlab to'ldirish uchun;</li>
+                <li>G) fikrni to'liq yoritish uchun;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Gap mazmunini aniqroq ifodalash uchun;</p>
+            </div>
+
+            <div class="question">
+                <h2>24. O‘quvchining o‘qishdagi qiyinchiliklarini aniqlash uchun nimalar ishlatiladi?</h2>
+                <ul>
+                <li>A) Diagnostik testlar va kuzatishlar;</li>
+                <li>B) Faqat yozma topshiriqlar;</li>
+                <li>V) testlar;</li>
+                <li>G) O‘quvchi o‘z-o‘zidan o‘qishini kutish;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Diagnostik testlar va kuzatishlar;</p>
+            </div>
+
+            <div class="question">
+                <h2>25. Matnni tushunish qobiliyati nimaga bog‘liq?</h2>
+                <ul>
+                <li>A) Lug‘at boyligi va fikrlash darajasi;</li>
+                <li>B) Faqat tez o‘qish bilan;</li>
+                <li>V) Faqat yodlash bilan;</li>
+                <li>G) Doimiy o‘qish va tahlil;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Lug‘at boyligi va fikrlash darajasi;</p>
+            </div>
+
+            <div class="question">
+                <h2>26. Undov belgisi qanday gaplarda ishlatiladi?</h2>
+                <ul>
+                <li>A) Kuchli his-hayajon bildiruvchi gaplarda;</li>
+                <li>B) Oddiy gaplarda;</li>
+                <li>V) qo'shma gaplarda;</li>
+                <li>G) tinch ohangdagi darak gaplarda;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Kuchli his-hayajon bildiruvchi gaplarda;</p>
+            </div>
+
+            <div class="question">
+                <h2>27. Folklor atamasi qachon fanga olib kirilgan?</h2>
+                <ul>
+                <li>A) 1846-yilda;</li>
+                <li>B) 1877-yilda;</li>
+                <li>V) 1889-yilda;</li>
+                <li>G) 1873-yilda;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) 1846-yilda;</p>
+            </div>
+
+            <div class="question">
+                <h2>28. Boshlang'ich sinflarda tinish belgilarini o'rgatishning asosiy printsipi nima?</h2>
+                <ul>
+                <li>A) Amaliy mashqlar orqali o'rgatish;</li>
+                <li>B) Faqat nazariy tushuntirish;</li>
+                <li>V) Faqat yodlash;</li>
+                <li>G) Faqat kuzatish;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Amaliy mashqlar orqali o'rgatish;</p>
+            </div>
+
+            <div class="question">
+                <h2>29. Kichik yoshdagi o'quvchilarga nuqta qo'yishni qanday o'rgatish kerak?</h2>
+                <ul>
+                <li>A) Oddiy darak gaplar misolida;</li>
+                <li>B) Murakkab gaplar misolida;</li>
+                <li>V) Qo'shma gaplar misolida;</li>
+                <li>G) Faqat nazariy jihatdan;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Oddiy darak gaplar misolida;</p>
+            </div>
+
+            <div class="question">
+                <h2>30. O‘qish tezligini oshirish qachon foydalidir?</h2>
+                <ul>
+                <li>A) Matnni tushungan holda va maqsad bilan o‘qilganda;</li>
+                <li>B) yodlash uchun;</li>
+                <li>V) topshiriqni tez tugatish uchun;</li>
+                <li>G) Asosiy fikr va tafsilotlarni ajratib o‘qish;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Matnni tushungan holda va maqsad bilan o‘qilganda;</p>
+            </div>
+              <div class="question">
+                <h2>31. Tinish belgilarini o'rgatishda qaysi didaktik printsipga amal qilinadi?</h2>
+                <ul>
+                <li>A) Osondan qiyinga, soddadan murakkabga;</li>
+                <li>B) Qiyindan osonga;</li>
+                <li>V) Murakkabdan soddaga;</li>
+                <li>G) Tartibsiz;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Osondan qiyinga, soddadan murakkabga;</p>
+            </div>
+
+            <div class="question">
+                <h2>32. Xalq og'zaki ijodi nechta turga bo'linadi?</h2>
+                <ul>
+                <li>A) 4 ta;</li>
+                <li>B) 3 ta;</li>
+                <li>V) 2 ta;</li>
+                <li>G) 5 ta;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) 4 ta;</p>
+            </div>
+
+            <div class="question">
+                <h2>33. Tire qanday vazifani bajaradi?</h2>
+                <ul>
+                <li>A) Bo'laklar orasidagi munosabatni ko'rsatadi;</li>
+                <li>B) so'zlovchini nutqini ifodalaydi;</li>
+                <li>V) ko'makchi va yuklamadan oldin qo'yiladi;</li>
+                <li>G) aniqlashtirib ayirib keladi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Bo'laklar orasidagi munosabatni ko'rsatadi;</p>
+            </div>
+
+            <div class="question">
+                <h2>34. Boshlang'ich sinflarda qaysi tinish belgilari o'rgatiladi?</h2>
+                <ul>
+                <li>A) Nuqta, vergul, so'roq va undov belgilari;</li>
+                <li>B) nuqta va vergul;</li>
+                <li>V) Barcha tinish belgilari;</li>
+                <li>G) undov nuqta vergul;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Nuqta, vergul, so'roq va undov belgilari;</p>
+            </div>
+
+            <div class="question">
+                <h2>35. O‘qish metodikasi nima bilan shug‘ullanadi?</h2>
+                <ul>
+                <li>A) O‘qitish jarayonida o‘qish savodxonligini shakllantirish bilan;</li>
+                <li>B) Faqat grammatik qoidalarni o‘rgatish bilan;</li>
+                <li>V) Matnni tahlil qilish va savol-javoblar qilish;</li>
+                <li>G) Yodlash texnikasi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) O‘qitish jarayonida o‘qish savodxonligini shakllantirish bilan;</p>
+            </div>
+
+            <div class="question">
+                <h2>36. Punktuatsiya xatolarini qanday bartaraf etish mumkin?</h2>
+                <ul>
+                <li>A) Tizimli mashqlar va takrorlash orqali;</li>
+                <li>B) tanbeh berish orqali;</li>
+                <li>V) baho qo'yish orqali;</li>
+                <li>G) interfaol o'yinlar orqali;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Tizimli mashqlar va takrorlash orqali;</p>
+            </div>
+
+            <div class="question">
+                <h2>37. Tinish belgilarini o'rgatishda matndan qanday foydalaniladi?</h2>
+                <ul>
+                <li>A) Namunali matnlar tahlil qilinadi;</li>
+                <li>B) o'qiladi va yozib olinadi;</li>
+                <li>V) ko'chiriladi;</li>
+                <li>G) ko'chirib yodlanadi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Namunali matnlar tahlil qilinadi;</p>
+            </div>
+
+            <div class="question">
+                <h2>38. Imlo qoidalari nima?</h2>
+                <ul>
+                <li>A) So'zlarni to'g'ri yozish qoidalari;</li>
+                <li>B) So'zlarni o'qish qoidalari;</li>
+                <li>V) So'zlarni talaffuz qilish qoidalari;</li>
+                <li>G) So'zlarni tushunish qoidalari;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) So'zlarni to'g'ri yozish qoidalari;</p>
+            </div>
+
+            <div class="question">
+                <h2>39. Unli tovushlar imlosi o'rgatilganda nimaga e'tibor beriladi?</h2>
+                <ul>
+                <li>A) To'g'ri talaffuz va yozuv farqiga;</li>
+                <li>B) yozuvga;</li>
+                <li>V) Faqat talaffuzga;</li>
+                <li>G) Faqat ma'noga;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) To'g'ri talaffuz va yozuv farqiga;</p>
+            </div>
+
+            <div class="question">
+                <h2>40. Undosh tovushlar imlosi qanday o'rgatiladi?</h2>
+                <ul>
+                <li>A) Talaffuz va yozuv qoidalari asosida;</li>
+                <li>B) morfologiya orqali;</li>
+                <li>V) mnemo texnologiya orqali;</li>
+                <li>G) gap orqali;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Talaffuz va yozuv qoidalari asosida;</p>
+            </div>
+
+            <div class="question">
+                <h2>41. Bosh harflar qachon ishlatiladi?</h2>
+                <ul>
+                <li>A) Gap boshi, xos otlar, unvonlarda;</li>
+                <li>B) Faqat gap boshida;</li>
+                <li>V) gap boshi va xos otlarda;</li>
+                <li>G) faqat nuqtadan keyin;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Gap boshi, xos otlar, unvonlarda;</p>
+            </div>
+
+            <div class="question">
+                <h2>42. So'zlarni qo'shib, ajratib yozish qoidalari qaysilarga tegishli?</h2>
+                <ul>
+                <li>A) Qo'shma so'zlar, so'z birikmalari va yuklamalarga;</li>
+                <li>B) qo'shma gap va qo'shma so'zlarga;</li>
+                <li>V) Faqat so'z birikmalarga;</li>
+                <li>G) bog'lovchi va yuklamalarga;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Qo'shma so'zlar, so'z birikmalari va yuklamalarga;</p>
+            </div>
+
+            <div class="question">
+                <h2>43. Bo'g'in ko'chirish qoidalari qanday?</h2>
+                <ul>
+                <li>A) Bo'g'in chegarasidan ko'chiriladi;</li>
+                <li>B) Istalgan joydan ko'chiriladi;</li>
+                <li>V) Ko'chirib bo'lmaydi;</li>
+                <li>G) nechta unli bo'lsa shuncha bo'ginga ko'chiriladi;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Bo'g'in chegarasidan ko'chiriladi;</p>
+            </div>
+
+            <div class="question">
+                <h2>44. Nutq nima?</h2>
+                <ul>
+                <li>A) ma'lum bir tilning ma'lum bir paytda va ma'lum bir vaziyatda namoyon bo'lishidir;</li>
+                <li>B) uzoq tarixga ega bo'lgan insonlar tomonidan foydalaniladigan ijtimoiy hodisadir;</li>
+                <li>V) ikki kishi o'rtasidagi suhbat;</li>
+                <li>G) leksik va grammatik hodisa;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) ma'lum bir tilning ma'lum bir paytda va ma'lum bir vaziyatda namoyon bo'lishidir;</p>
+            </div>
+
+            <div class="question">
+                <h2>45. Imlo qoidalarini o'rgatishning asosiy bosqichlari qaysilar?</h2>
+                <ul>
+                <li>A) Tanishtirish, mashq qilish, mustahkamlash;</li>
+                <li>B) mashq va tanishtirish;</li>
+                <li>V) Faqat mashq qilish;</li>
+                <li>G) Faqat mustahkamlash;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Tanishtirish, mashq qilish, mustahkamlash;</p>
+            </div>
+
+            <div class="question">
+                <h2>46. Imlo xatolari qanday turlarga bo'linadi?</h2>
+                <ul>
+                <li>A) Fonetik, grammatik, leksik xatolar;</li>
+                <li>B) punktuatsion, orfoepik, fonetik;</li>
+                <li>V) fonetik va grammatik;</li>
+                <li>G) Faqat leksik;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Fonetik, grammatik, leksik xatolar;</p>
+            </div>
+
+            <div class="question">
+                <h2>47. Orfografik mashqlar qanday tashkil etiladi?</h2>
+                <ul>
+                <li>A) Imlo qoidalarini qo'llash orqali;</li>
+                <li>B) fonetik tahlil orqali;</li>
+                <li>V) to'g'ri talaffuz orqali;</li>
+                <li>G) Faqat o'qish orqali;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Imlo qoidalarini qo'llash orqali;</p>
+            </div>
+
+            <div class="question">
+                <h2>48. Imlo lug'atidan qanday foydalaniladi?</h2>
+                <ul>
+                <li>A) Noma'lum so'zlarni tekshirish uchun;</li>
+                <li>B) orfoepik xatolarni aniqlash uchun;</li>
+                <li>V) Faqat yozish uchun;</li>
+                <li>G) lug'at boyligini oshirish uchun;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Noma'lum so'zlarni tekshirish uchun;</p>
+            </div>
+
+            <div class="question">
+                <h2>49. Boshlang'ich sinflarda imlo o'rgatishning maqsadi nima?</h2>
+                <ul>
+                <li>A) To'g'ri yozish ko'nikmalarini shakllantirish;</li>
+                <li>B) grammatikani o'rgatish;</li>
+                <li>V) tallafuz va o'qishni o'rgatish;</li>
+                <li>G) Faqat gapirishni o'rgatish;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) To'g'ri yozish ko'nikmalarini shakllantirish;</p>
+            </div>
+
+            <div class="question">
+                <h2>50. "E" va "Ye" harflari qachon ishlatiladi?</h2>
+                <ul>
+                <li>A) Talaffuzga qarab;</li>
+                <li>B) imloga qarab;</li>
+                <li>V) Faqat gap boshida;</li>
+                <li>G) Faqat gap oxirida;</li>
+                </ul>
+                <p class="correct">To'g'ri javob: A) Talaffuzga qarab;</p>
+            </div>
+            <div class="question">
+            <h2>51. O‘qish jarayonida asosiy maqsad nima?</h2>
+            <ul>
+                <li>A) Matn mazmunini tushunish va undan foydalanish;</li>
+                <li>B) o‘qib yozishda foydalanish;</li>
+                <li>V) tez va xatolarsiz o‘qish;</li>
+                <li>G) imloviy xatolarni topish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Matn mazmunini tushunish va undan foydalanish;</p>
+            </div>
+
+            <div class="question">
+            <h2>52. Ko‘makchi so‘zlar qanday yoziladi?</h2>
+            <ul>
+                <li>A) Ajratib yoziladi;</li>
+                <li>B) Qo‘shib yoziladi;</li>
+                <li>V) Chiziqcha bilan yoziladi;</li>
+                <li>G) Yozilmaydi;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Ajratib yoziladi;</p>
+            </div>
+
+            <div class="question">
+            <h2>53. Vazifadosh ko‘makchi qaysi gapda qo‘llanilgan?</h2>
+            <ul>
+                <li>A) sinfga Zarifa degan qiz kirib keldi;</li>
+                <li>B) stol ustida yashil olma bor;</li>
+                <li>V) oilaviy tadbirimizga bolamgina kelmadi;</li>
+                <li>G) onam, akam va men bozorga bordik;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) sinfga Zarifa degan qiz kirib keldi;</p>
+            </div>
+
+            <div class="question">
+            <h2>54. Takroriy so‘zlar qanday yoziladi?</h2>
+            <ul>
+                <li>A) Chiziqcha bilan yoziladi;</li>
+                <li>B) Qo‘shib yoziladi;</li>
+                <li>V) Ajratib yoziladi;</li>
+                <li>G) Vergul bilan yoziladi;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Chiziqcha bilan yoziladi;</p>
+            </div>
+
+            <div class="question">
+            <h2>55. Imlo qoidalarini mustahkamlashda qanday metodlar qo‘llaniladi?</h2>
+            <ul>
+                <li>A) Ko‘chirish, nazorat yozuv, testlar;</li>
+                <li>B) Faqat ko‘chirish;</li>
+                <li>V) Faqat nazorat yozuv;</li>
+                <li>G) Faqat testlar;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Ko‘chirish, nazorat yozuv, testlar;</p>
+            </div>
+
+            <div class="question">
+            <h2>56. Imlo xatolarini tahlil qilish nimaga yordam beradi?</h2>
+            <ul>
+                <li>A) Xatolarni bartaraf etish yo‘llarini topishga;</li>
+                <li>B) Faqat baho qo‘yishga;</li>
+                <li>V) Faqat tanbeh berishga;</li>
+                <li>G) Hech narsaga;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Xatolarni bartaraf etish yo‘llarini topishga;</p>
+            </div>
+
+            <div class="question">
+            <h2>57. O‘qish malakasining asosiy sifatlari qaysilar?</h2>
+            <ul>
+                <li>A) To‘g‘ri, tez, ongli, ifodali o‘qish;</li>
+                <li>B) tez o‘qish va yodlash;</li>
+                <li>V) to‘g‘ri o‘qish;</li>
+                <li>G) chiroyli va ravon o‘qish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) To‘g‘ri, tez, ongli, ifodali o‘qish;</p>
+            </div>
+
+            <div class="question">
+            <h2>58. To‘g‘ri o‘qish nima?</h2>
+            <ul>
+                <li>A) Tovush va harflarni to‘g‘ri talaffuz qilish;</li>
+                <li>B) Faqat tez o‘qish;</li>
+                <li>V) Faqat baland ovozda o‘qish;</li>
+                <li>G) sekin va bir xil tempda o‘qish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Tovush va harflarni to‘g‘ri talaffuz qilish;</p>
+            </div>
+
+            <div class="question">
+            <h2>59. Tez o‘qish deganda nima tushuniladi?</h2>
+            <ul>
+                <li>A) O‘qish tezligining me’yoriga muvofiq bo‘lishi;</li>
+                <li>B) baland ovozda o‘qish;</li>
+                <li>V) qayta-qayta o‘qish;</li>
+                <li>G) faqat tanish matnni o‘qish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) O‘qish tezligining me’yoriga muvofiq bo‘lishi;</p>
+            </div>
+
+            <div class="question">
+            <h2>60. Ongli o‘qish nima?</h2>
+            <ul>
+                <li>A) O‘qilayotgan matnni to‘liq tushunish;</li>
+                <li>B) ifodali o‘qish;</li>
+                <li>V) faqat tez o‘qish;</li>
+                <li>G) yod olish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) O‘qilayotgan matnni to‘liq tushunish;</p>
+            </div>
+
+            <div class="question">
+            <h2>61. Ifodali o‘qish nimani talab qiladi?</h2>
+            <ul>
+                <li>A) Intonatsiya, urg‘u va pauzadan foydalanish;</li>
+                <li>B) tez o‘qish;</li>
+                <li>V) baland ovozda o‘qish;</li>
+                <li>G) sekin o‘qish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Intonatsiya, urg‘u va pauzadan foydalanish;</p>
+            </div>
+
+            <div class="question">
+            <h2>62. Nafas ifodali o‘qishda qanday rol o‘ynaydi?</h2>
+            <ul>
+                <li>A) Tovushni to‘g‘ri chiqarishga yordam beradi;</li>
+                <li>B) faqat nafas olish uchun;</li>
+                <li>V) tovushlarni ajratish uchun;</li>
+                <li>G) ahamiyati yo‘q;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Tovushni to‘g‘ri chiqarishga yordam beradi;</p>
+            </div>
+
+            <div class="question">
+            <h2>63. Ovoz ifodali o‘qishda nima vazifani bajaradi?</h2>
+            <ul>
+                <li>A) Mazmun va his-tuyg‘uni yetkazadi;</li>
+                <li>B) chiroyli o‘qish uchun;</li>
+                <li>V) baland bo‘lishi kerak;</li>
+                <li>G) past bo‘lishi kerak;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Mazmun va his-tuyg‘uni yetkazadi;</p>
+            </div>
+
+            <div class="question">
+            <h2>64. Intonatsiya nima?</h2>
+            <ul>
+                <li>A) Nutq ohangining ko‘tarilishi va tushishi;</li>
+                <li>B) tez gapirish;</li>
+                <li>V) baland gapirish;</li>
+                <li>G) qofiya;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Nutq ohangining ko‘tarilishi va tushishi;</p>
+            </div>
+
+            <div class="question">
+            <h2>65. Ritm va temp nimani bildiradi?</h2>
+            <ul>
+                <li>A) O‘qish tezligi va izchilligi;</li>
+                <li>B) balandlik;</li>
+                <li>V) pauza;</li>
+                <li>G) urg‘u;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) O‘qish tezligi va izchilligi;</p>
+            </div>
+
+            <div class="question">
+            <h2>66. Urg‘u nimani bildiradi?</h2>
+            <ul>
+                <li>A) Muhim so‘zlarni ajratib ko‘rsatadi;</li>
+                <li>B) ahamiyati yo‘q;</li>
+                <li>V) faqat oxirida;</li>
+                <li>G) faqat boshida;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Muhim so‘zlarni ajratib ko‘rsatadi;</p>
+            </div>
+
+            <div class="question">
+            <h2>67. Pauza qachon zarur?</h2>
+            <ul>
+                <li>A) Mazmun va tinish belgilari uchun;</li>
+                <li>B) faqat nafas olish uchun;</li>
+                <li>V) istalgan paytda;</li>
+                <li>G) ahamiyatsiz;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Mazmun va tinish belgilari uchun;</p>
+            </div>
+
+            <div class="question">
+            <h2>68. Kitobxonlik faoliyatini shakllantirish nima?</h2>
+            <ul>
+                <li>A) Kitob o‘qishga qiziqish uyg‘otish;</li>
+                <li>B) faqat ertak o‘qish;</li>
+                <li>V) faqat she’r o‘qish;</li>
+                <li>G) majburiy o‘qish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Kitob o‘qishga qiziqish uyg‘otish;</p>
+            </div>
+
+            <div class="question">
+            <h2>69. O‘qish texnikasi deganda nima tushuniladi?</h2>
+            <ul>
+                <li>A) O‘qishning mexanik tomoni;</li>
+                <li>B) mazmun;</li>
+                <li>V) ifodali o‘qish;</li>
+                <li>G) yozish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) O‘qishning mexanik tomoni;</p>
+            </div>
+
+            <div class="question">
+            <h2>70. Jim o‘qish qachon o‘rgatiladi?</h2>
+            <ul>
+                <li>A) 2-sinfdan boshlab;</li>
+                <li>B) 1-sinfdan;</li>
+                <li>V) 3-sinfdan;</li>
+                <li>G) 4-sinfdan;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) 2-sinfdan boshlab;</p>
+            </div>
+
+            <div class="question">
+            <h2>71. Baland ovozda o‘qish qachon muhim?</h2>
+            <ul>
+                <li>A) O‘qish texnikasini nazorat qilishda;</li>
+                <li>B) faqat boshida;</li>
+                <li>V) qayg‘uli joyda;</li>
+                <li>G) ahamiyatsiz;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) O‘qish texnikasini nazorat qilishda;</p>
+            </div>
+
+            <div class="question">
+            <h2>72. O‘qish savodxonligini baholash vositalari qaysilar?</h2>
+            <ul>
+                <li>A) Testlar, kuzatish, yozma ishlar;</li>
+                <li>B) faqat tezlik;</li>
+                <li>V) faqat talaffuz;</li>
+                <li>G) vaqt;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Testlar, kuzatish, yozma ishlar;</p>
+            </div>
+
+            <div class="question">
+            <h2>73. O‘qish sifatini oshirish metodlari qaysilar?</h2>
+            <ul>
+                <li>A) Rolda, sharhlab, ifodali o‘qish;</li>
+                <li>B) tez o‘qish;</li>
+                <li>V) sekin o‘qish;</li>
+                <li>G) past ovozda;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Rolda, sharhlab, ifodali o‘qish;</p>
+            </div>
+
+            <div class="question">
+            <h2>74. O‘qish malakasi qanday nazorat qilinadi?</h2>
+            <ul>
+                <li>A) Me’yorlar asosida baholash;</li>
+                <li>B) faqat tinglash;</li>
+                <li>V) kuzatish;</li>
+                <li>G) suhbat;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Me’yorlar asosida baholash;</p>
+            </div>
+
+            <div class="question">
+            <h2>75. Kitob tanlashda nimaga e’tibor beriladi?</h2>
+            <ul>
+                <li>A) Yosh va qiziqishga mosligiga;</li>
+                <li>B) muqovasiga;</li>
+                <li>V) hajmiga;</li>
+                <li>G) rasmiga;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Yosh va qiziqishga mosligiga;</p>
+            </div>
+
+            <div class="question">
+            <h2>76. Syujet nima?</h2>
+            <ul>
+                <li>A) Voqealar ketma-ketligi;</li>
+                <li>B) qahramon;</li>
+                <li>V) joy;</li>
+                <li>G) vaqt;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Voqealar ketma-ketligi;</p>
+            </div>
+
+            <div class="question">
+            <h2>77. Kompozitsiya nima?</h2>
+            <ul>
+                <li>A) Asarning tuzilishi;</li>
+                <li>B) boblar soni;</li>
+                <li>V) sahifa;</li>
+                <li>G) syujet;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Asarning tuzilishi;</p>
+            </div>
+
+            <div class="question">
+            <h2>78. Badiiy tasvir vositalari qaysilar?</h2>
+            <ul>
+                <li>A) Tashbeh, kinoya, metafora, epitet;</li>
+                <li>B) faqat tashbeh;</li>
+                <li>V) faqat metafora;</li>
+                <li>G) faqat kinoya;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Tashbeh, kinoya, metafora, epitet;</p>
+            </div>
+
+            <div class="question">
+            <h2>79. Tashbeh nima?</h2>
+            <ul>
+                <li>A) O‘xshatish;</li>
+                <li>B) inkor;</li>
+                <li>V) tanqid;</li>
+                <li>G) tasvir;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) O‘xshatish;</p>
+            </div>
+
+            <div class="question">
+            <h2>80. Kinoya nima?</h2>
+            <ul>
+                <li>A) So‘zning boshqa ma’noda ishlatilishi;</li>
+                <li>B) to‘g‘ri ma’no;</li>
+                <li>V) tashbeh;</li>
+                <li>G) tasvir;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) So‘zning boshqa ma’noda ishlatilishi;</p>
+            </div>
+
+            <div class="question">
+            <h2>81. Epitet nima?</h2>
+            <ul>
+                <li>A) Badiiy ta’riflovchi;</li>
+                <li>B) kinoya;</li>
+                <li>V) metafora;</li>
+                <li>G) syujet;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Badiiy ta’riflovchi;</p>
+            </div>
+
+            <div class="question">
+            <h2>82. Lirik asar nima?</h2>
+            <ul>
+                <li>A) His-tuyg‘uni ifodalovchi asar;</li>
+                <li>B) voqeani hikoya;</li>
+                <li>V) dialog;</li>
+                <li>G) nasriy;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) His-tuyg‘uni ifodalovchi asar;</p>
+            </div>
+
+            <div class="question">
+            <h2>83. Epik asar nima?</h2>
+            <ul>
+                <li>A) Voqeani hikoya qiluvchi;</li>
+                <li>B) she’riy;</li>
+                <li>V) dialog;</li>
+                <li>G) monolog;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Voqeani hikoya qiluvchi;</p>
+            </div>
+
+            <div class="question">
+            <h2>84. Dramatik asar nima?</h2>
+            <ul>
+                <li>A) Dialog asosidagi asar;</li>
+                <li>B) hikoya;</li>
+                <li>V) she’r;</li>
+                <li>G) maqola;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Dialog asosidagi asar;</p>
+            </div>
+
+            <div class="question">
+            <h2>85. Asarning emosional ta’siri qanday kuchayadi?</h2>
+            <ul>
+                <li>A) Ifodali o‘qish orqali;</li>
+                <li>B) tez o‘qish;</li>
+                <li>V) sekin o‘qish;</li>
+                <li>G) pauza;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Ifodali o‘qish orqali;</p>
+            </div>
+
+            <div class="question">
+            <h2>86. O‘qish savodxonligi nimani anglatadi?</h2>
+            <ul>
+                <li>A) Matnni anglash va foydalanish;</li>
+                <li>B) tez o‘qish;</li>
+                <li>V) talaffuz;</li>
+                <li>G) yozish;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Matnni anglash va foydalanish;</p>
+            </div>
+
+            <div class="question">
+            <h2>87. O‘qish jarayonida asosiy vazifa nima?</h2>
+            <ul>
+                <li>A) Matnni tushunish;</li>
+                <li>B) yozish;</li>
+                <li>V) tezlik;</li>
+                <li>G) yodlash;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Matnni tushunish;</p>
+            </div>
+
+            <div class="question">
+            <h2>88. Badiiy asarni tahlil qilishdan maqsad nima?</h2>
+            <ul>
+                <li>A) Matn bilan ishlash ko‘nikmasini shakllantirish;</li>
+                <li>B) yodlash;</li>
+                <li>V) tez o‘qish;</li>
+                <li>G) baho;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Matn bilan ishlash ko‘nikmasini shakllantirish;</p>
+            </div>
+
+            <div class="question">
+            <h2>89. Asarda bosh g‘oya qanday aniqlanadi?</h2>
+            <ul>
+                <li>A) Umumiy mazmun orqali;</li>
+                <li>B) sarlavha;</li>
+                <li>V) qahramon;</li>
+                <li>G) syujet;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Umumiy mazmun orqali;</p>
+            </div>
+
+            <div class="question">
+            <h2>90. Folklor atamasini kim kiritgan?</h2>
+            <ul>
+                <li>A) William Thoms;</li>
+                <li>B) Gorkiy;</li>
+                <li>V) Bekon;</li>
+                <li>G) Grinn;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) William Thoms;</p>
+            </div>
+
+            <div class="question">
+            <h2>91. Mehnat nima?</h2>
+            <ul>
+                <li>A) Jamiyat rivoji uchun zarur faoliyat;</li>
+                <li>B) dam olish;</li>
+                <li>V) o‘yin;</li>
+                <li>G) majburiyat;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Jamiyat rivoji uchun zarur faoliyat;</p>
+            </div>
+
+            <div class="question">
+            <h2>92. Mehnat faoliyati nimaga ta’sir qiladi?</h2>
+            <ul>
+                <li>A) Shaxs shakllanishiga;</li>
+                <li>B) faqat jismoniy;</li>
+                <li>V) faqat ruhiy;</li>
+                <li>G) ta’sir qilmaydi;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Shaxs shakllanishiga;</p>
+            </div>
+
+            <div class="question">
+            <h2>93. Texnologiya fanida qaysi fanlar asos bo‘ladi?</h2>
+            <ul>
+                <li>A) Chizmachilik, materialshunoslik, elektrotexnika;</li>
+                <li>B) adabiyot;</li>
+                <li>V) tarix;</li>
+                <li>G) biologiya;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Chizmachilik, materialshunoslik, elektrotexnika;</p>
+            </div>
+
+            <div class="question">
+            <h2>94. Kuchlanish qaysi harf bilan belgilanadi?</h2>
+            <ul>
+                <li>A) U;</li>
+                <li>B) I;</li>
+                <li>V) R;</li>
+                <li>G) P;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) U;</p>
+            </div>
+
+            <div class="question">
+            <h2>95. «Ta’lim to‘g‘risida»gi qonun qachon qabul qilingan?</h2>
+            <ul>
+                <li>A) 1997-yil;</li>
+                <li>B) 1990-yil;</li>
+                <li>V) 2000-yil;</li>
+                <li>G) 1999-yil;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) 1997-yil;</p>
+            </div>
+
+            <div class="question">
+            <h2>96. «Ta’lim to‘g‘risida»gi qonun necha moddadan iborat?</h2>
+            <ul>
+                <li>A) 34 ta;</li>
+                <li>B) 30 ta;</li>
+                <li>V) 31 ta;</li>
+                <li>G) 20 ta;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) 34 ta;</p>
+            </div>
+
+            <div class="question">
+            <h2>97. Kadrlar tayyorlash milliy dasturi nechta bobdan iborat?</h2>
+            <ul>
+                <li>A) 5 ta;</li>
+                <li>B) 2 ta;</li>
+                <li>V) 3 ta;</li>
+                <li>G) 1 ta;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) 5 ta;</p>
+            </div>
+
+            <div class="question">
+            <h2>98. Al-Farobiy qaysi kasbni e’zozlagan?</h2>
+            <ul>
+                <li>A) Bog‘bonlik;</li>
+                <li>B) Kashtachilik;</li>
+                <li>V) Etikdo‘zlik;</li>
+                <li>G) Yog‘ochsozlik;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Bog‘bonlik;</p>
+            </div>
+
+            <div class="question">
+            <h2>99. Texnologiya fani nimaga xizmat qiladi?</h2>
+            <ul>
+                <li>A) Amaliy bilim va ko‘nikma berishga;</li>
+                <li>B) faqat nazariya;</li>
+                <li>V) yodlash;</li>
+                <li>G) baholash;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) Amaliy bilim va ko‘nikma berishga;</p>
+            </div>
+
+            <div class="question">
+            <h2>100. Texnologiya fanining asosiy vazifasi nima?</h2>
+            <ul>
+                <li>A) O‘quvchini hayotga va mehnatga tayyorlash;</li>
+                <li>B) faqat baho qo‘yish;</li>
+                <li>V) nazariya;</li>
+                <li>G) yodlash;</li>
+            </ul>
+            <p class="correct">To'g'ri javob: A) O‘quvchini hayotga va mehnatga tayyorlash;</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Ensure the script runs in an HTML environment
+        document.addEventListener("DOMContentLoaded", function () {
+            function filterQuestions() {
+                const searchInput = document.getElementById('search').value.toLowerCase();
+                const questions = document.querySelectorAll('.question');
+
+                questions.forEach((question) => {
+                    const text = question.textContent.toLowerCase();
+                    question.style.display = text.includes(searchInput) ? 'block' : 'none';
+                });
+            }
+
+            document.getElementById('search').addEventListener('input', filterQuestions);
+        });
+    </script>
+</body>
+</html>
